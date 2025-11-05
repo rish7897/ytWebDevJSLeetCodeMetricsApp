@@ -65,6 +65,7 @@ h1{
     font-weight: 700;
     columns: white;
     background: conic-gradient(rgb(53, 147, 53) var(--progress-degree, 0%), rgb(29, 50, 29) 0%);
+    flex-direction: column;
 }
 
 .circle span{
@@ -77,4 +78,28 @@ h1{
     justify-content: space-evenly;
     flex-wrap: wrap;
     gap: 10px;
+}
+
+.stats-card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    justify-content: space-around;
+}
+
+h4{
+    font-size: 1rem;
+
+}
+
+.card{
+    background-color: rgb(43, 57, 159);
+    width: 40%;
+    max-width: 290px;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 1rem;
+    min-height: 100px;
 }
